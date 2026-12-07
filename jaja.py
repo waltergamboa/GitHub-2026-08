@@ -1,2 +1,3 @@
 lita = []
 
+lita.count()
